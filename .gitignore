@@ -1,0 +1,11 @@
+.env
+user_config.json
+bot_debug.log
+__pycache__/
+*.pyc
+.vscode/
+node_modules/
+dist/
+build/
+*.bak
+*.tmp
